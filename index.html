@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LUXSTAY — hashamatli mehmonxona. Unutilmas dam olish, premium xizmat va qulay bron qilish.">
+<title>LUXSTAY | Premium Hotel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline"><span>✦ LUXURY STAY EXPERIENCE</span><span>24/7 XIZMAT · PREMIUM QULAYLIK</span><span>+998 90 000 00 00</span></div>
+<header class="header">
+  <a class="brand" href="#home"><span class="brand-mark">L</span><span>LUX<span>STAY</span><small>HOTEL & RESORT</small></span></a>
+  <button class="menu-toggle" aria-label="Menyuni ochish">☰</button>
+  <nav id="nav"><a href="#home">Bosh sahifa</a><a href="#rooms">Xonalar</a><a href="#experience">Imkoniyatlar</a><a href="#gallery">Galereya</a><a href="#contact">Aloqa</a></nav>
+  <a class="header-cta" href="#booking">Xonani band qilish <b>↗</b></a>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-bg"></div><div class="hero-shade"></div>
+ <div class="hero-content"><p class="eyebrow"><i></i> HASHAMAT VA OSOYISHTALIK MASKANI</p>
+ <h1>Har bir lahza —<br><em>alohida</em> taassurot.</h1>
+ <p class="hero-desc">LUXSTAY’da nafis dizayn, samimiy xizmat va unutilmas dam olish birlashadi. Siz uchun yaratilgan mukammal muhit.</p>
+ <div class="hero-actions"><a class="btn gold" href="#rooms">Xonalarni ko‘rish <span>↗</span></a><a class="text-link" href="#experience">Mehmonxonani kashf eting <span>→</span></a></div>
+ <div class="hero-note"><span class="line"></span> SIZNING QULAYLIGINGIZ — BIZNING USTUVORLIGIMIZ</div></div>
+ <div class="hero-side">LUXURY · COMFORT · EXPERIENCE</div>
+ <div class="hero-bottom"><span>01 / 04</span><span class="scroll">PASTGA SURING ↓</span><span>TOSHKENT · O‘ZBEKISTON</span></div>
+</section>
+<section class="booking-strip" id="booking">
+ <div class="booking-intro"><small>REJANGIZNI BOSHLANG</small><h2>Yashashni band qiling</h2></div>
+ <form id="bookingForm" class="quick-form">
+  <label>KELISH SANASI<input type="date" id="checkin" required></label>
+  <label>KETISH SANASI<input type="date" id="checkout" required></label>
+  <label>MEHMONLAR<select id="guests"><option>1 mehmon</option><option selected>2 mehmon</option><option>3 mehmon</option><option>4 mehmon</option><option>5+ mehmon</option></select></label>
+  <button class="btn gold" type="submit">Mavjudlikni tekshirish ↗</button>
+ </form>
+ <p class="form-hint" id="quickHint">Sanalarni tanlang — bron so‘rovingizni yuborish oynasi ochiladi.</p>
+</section>
+<section class="section intro-section" id="experience">
+ <div class="section-kicker">01 — LUXSTAY HAQIDA</div><div class="intro-grid">
+  <div><h2 class="section-title">Oddiy mehmonxona emas.<br><em>Yangi hissiyotlar.</em></h2></div>
+  <div class="intro-copy"><p>LUXSTAY — shinamlik va zamonaviy hashamat uyg‘unlashgan makon. Har bir detal sizning xotirjamligingiz, vaqtingiz va qulayligingiz uchun o‘ylangan.</p><a class="under-link" href="#contact">Biz haqimizda ko‘proq <span>↗</span></a></div>
+ </div>
+ <div class="feature-cards">
+  <article class="feature"><span>01</span><div class="feature-icon">✧</div><h3>Nafis dizayn</h3><p>Har bir xonada zamonaviy uslub va iliq muhit.</p></article>
+  <article class="feature"><span>02</span><div class="feature-icon">♧</div><h3>Shaxsiy e’tibor</h3><p>Har bir mehmon uchun samimiy va e’tiborli xizmat.</p></article>
+  <article class="feature"><span>03</span><div class="feature-icon">◈</div><h3>Yuqori qulaylik</h3><p>Dam olishingiz uchun zarur barcha imkoniyatlar.</p></article>
+  <article class="feature"><span>04</span><div class="feature-icon">⌁</div><h3>Unutilmas tajriba</h3><p>Har bir tashrifingiz o‘ziga xos xotiraga aylanadi.</p></article>
+ </div>
+</section>
+<section class="rooms-section section" id="rooms">
+ <div class="section-kicker">02 — BIZNING XONALAR</div>
+ <div class="section-head"><div><h2 class="section-title">Sizga mos <em>makon.</em></h2><p class="muted">Har xil ehtiyoj va did uchun tanlangan xonalar.</p></div><a class="under-link" href="#booking">Barchasini band qilish ↗</a></div>
+ <div class="room-filters"><button class="filter active" data-filter="all">Barchasi</button><button class="filter" data-filter="standard">Standard</button><button class="filter" data-filter="deluxe">Deluxe</button><button class="filter" data-filter="suite">Suite</button></div>
+ <div class="room-grid" id="roomGrid"></div>
+</section>
+<section class="banner">
+ <div class="banner-image"></div><div class="banner-content"><p class="eyebrow">LUXSTAY WELLNESS</p><h2>O‘zingizga vaqt<br><em>ajrating.</em></h2><p>Shahar shovqinidan uzoqlashing. Tinchlik, qulaylik va yangilanish sizni kutmoqda.</p><a class="btn outline" href="#services">Imkoniyatlarni ko‘rish ↗</a></div>
+</section>
+<section class="section services-section" id="services">
+ <div class="section-kicker">03 — XIZMATLAR</div><div class="section-head"><h2 class="section-title">Siz uchun <em>hammasi.</em></h2><p class="muted">Qulay dam olish uchun puxta o‘ylangan xizmatlar.</p></div>
+ <div class="service-grid">
+  <article class="service"><div class="service-symbol">♨</div><div><h3>Spa & Wellness</h3><p>Dam olish va kuch yig‘ish uchun maxsus muhit.</p></div><span>↗</span></article>
+  <article class="service"><div class="service-symbol">♧</div><div><h3>Restoran</h3><p>Mahalliy va xalqaro taomlardan lazzatlaning.</p></div><span>↗</span></article>
+  <article class="service"><div class="service-symbol">⌖</div><div><h3>Aeroport transferi</h3><p>Manzilingizga qulay va ishonchli yetib boring.</p></div><span>↗</span></article>
+  <article class="service"><div class="service-symbol">◷</div><div><h3>24/7 resepshn</h3><p>Istalgan vaqtda yordam va ma’lumot.</p></div><span>↗</span></article>
+  <article class="service"><div class="service-symbol">⌘</div><div><h3>Tezkor Wi-Fi</h3><p>Ish va hordiq uchun barqaror internet.</p></div><span>↗</span></article>
+  <article class="service"><div class="service-symbol">♙</div><div><h3>Fitness markazi</h3><p>Faol hayot tarzingizni safarda ham davom ettiring.</p></div><span>↗</span></article>
+ </div>
+</section>
+<section class="gallery-section section" id="gallery">
+ <div class="section-kicker">04 — GALEREYA</div><div class="section-head"><h2 class="section-title">Muhitni <em>his eting.</em></h2><p class="muted">LUXSTAY olamidan bir nigoh.</p></div>
+ <div class="gallery-grid">
+  <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1100&q=85" alt="Zamonaviy mehmonxona xonasi">
+  <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=85" alt="Mehmonxona hovuzi">
+  <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85" alt="Restoran interyeri">
+  <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="Mehmonxona dam olish hududi">
+  <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=85" alt="Hashamatli xona">
+ </div>
+</section>
+<section class="quote-section"><div class="quote-mark">“</div><blockquote>Sayohatning eng go‘zal qismi — o‘zingizni uydagidek his qiladigan joyni topish.</blockquote><span>LUXSTAY FALSAFASI</span></section>
+<section class="contact-section section" id="contact">
+ <div class="section-kicker">05 — BIZ BILAN BOG‘LANING</div><div class="contact-grid"><div><h2 class="section-title">Sizni <em>kutamiz.</em></h2><p class="muted">Savollaringiz bormi yoki tashrifingizni rejalashtiryapsizmi? Biz bilan bog‘laning.</p><div class="contact-details"><div><small>TELEFON</small><p>+998 90 000 00 00</p></div><div><small>MANZIL</small><p>Toshkent, O‘zbekiston</p></div><div><small>ISH VAQTI</small><p>Har kuni · 24 soat</p></div></div></div>
+ <form class="contact-form" id="contactForm"><label>ISMINGIZ<input id="contactName" required placeholder="Ismingiz"></label><label>TELEFON RAQAM<input id="contactPhone" required placeholder="+998 __ ___ __ __"></label><label>XABARINGIZ<textarea id="contactMessage" rows="4" placeholder="Xabaringizni yozing..."></textarea></label><button class="btn gold" type="submit">Xabar yuborish ↗</button><p class="form-hint" id="contactHint"></p></form></div>
+</section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">L</span><span>LUX<span>STAY</span><small>HOTEL & RESORT</small></span></a><p>Hashamat. Qulaylik. Unutilmas lahzalar.</p><span>© 2026 LUXSTAY. Barcha huquqlar himoyalangan.</span><a href="#home" class="to-top">YUQORIGA ↑</a></footer>
+<div class="modal" id="bookingModal" aria-hidden="true"><div class="modal-card"><button class="modal-close" id="closeModal">×</button><p class="eyebrow">LUXSTAY BOOKING</p><h2>Bron so‘rovi</h2><p class="muted">Ma’lumotlaringizni qoldiring. So‘rov ushbu qurilmada saqlanadi.</p><form id="fullBooking"><label>Ism familiya<input id="guestName" required placeholder="To‘liq ismingiz"></label><label>Telefon<input id="guestPhone" required placeholder="+998 __ ___ __ __"></label><label>Xona turi<select id="roomChoice"><option>Deluxe King</option><option>Classic Standard</option><option>Executive Suite</option><option>Family Room</option><option>Boshqa / maslahat kerak</option></select></label><label>Izoh<textarea id="guestNote" rows="3" placeholder="Qo‘shimcha talablar..."></textarea></label><button class="btn gold" type="submit">Bron so‘rovini saqlash ↗</button></form><div id="bookingSuccess" class="success" hidden></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
